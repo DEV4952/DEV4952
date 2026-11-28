@@ -5,11 +5,7 @@
 
 <p align="left"> <img src="https://komarev.com/ghpvc/?username=dev4952&label=Profile%20views&color=0e75b6&style=flat" alt="dev4952" /> </p>
 
-- 👨‍💻WORKING <a href="https://plant.redcross.or.th">Save the tree save the earth REDCROSS THAILAND</a>
-
-- 🌱 I’m currently learning **AI Project and website**
-
-- 💬 Ask me about **pitching hackathon**
+- 🌱 I’m currently learning **AI Project**
 
 - 📫 How to reach me **chaithongsorawit61@gmail.com**
 
@@ -31,7 +27,7 @@
   </tr>
   <tr>
     <td>University</td>
-    <td>->> CPE,KMUTT</tl>
+    <td>CPE,KMUTT</tl>
 </table>
 <br/>
 <h3 align="left">Connect with me:</h3>
